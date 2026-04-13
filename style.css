@@ -1,0 +1,58 @@
+
+:root {
+  --bg: #f2f7ff; 
+  --text: #1f2937;
+  --primary: #3b82f6; 
+  --card: #ffffff;
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text); 
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+
+.site-header,
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.hero {
+  background: var(--card);
+  max-width: 720px; /* # Ancho máximo del contenedor */
+  margin: 2rem auto; /* # Centra el bloque horizontalmente y añade espacio arriba y abajo */
+  padding: 2rem; /* # Espacio interno dentro del bloque */
+  border-radius: 1rem; /* # Bordes redondeados */
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08); /* # Sombra suave para profundidad */
+}
+
+.hero h2 {
+  margin-bottom: 1rem; /* # Separación debajo del subtítulo */
+}
+
+/* # Estilos del botón con clase .button */
+.button {
+  display: inline-block; /* # Permite aplicar padding y margin correctamente */
+  margin-top: 1.5rem; /* # Separación superior para el botón */
+  padding: 0.9rem 1.8rem; /* # Espacio interior del botón */
+  text-decoration: none; /* # Elimina subrayado de enlace */
+  color: white; /* # Color del texto del botón */
+  background: var(--primary); /* # Fondo del botón con color principal */
+  border-radius: 999px; /* # Botón con forma de píldora */
+}
+
+.button:hover {
+  background: #2563eb; /* # Color de fondo al pasar el cursor */
+}
