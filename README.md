@@ -1,16 +1,16 @@
-# Turismo Alto Bio Bío — Landing Page
+# Turismo Alto Bio BÃ­o â€” Landing Page
 
-Página web estática de presentación turística enfocada en el diseño y maquetación con **HTML5** y **CSS3**.
+PÃ¡gina web estÃ¡tica de presentaciÃ³n turÃ­stica enfocada en el diseÃ±o y maquetaciÃ³n con **HTML5** y **CSS3**.
 
-## Tecnologías
+## TecnologÃ­as
 
-- HTML5 semántico
+- HTML5 semÃ¡ntico
 - CSS3
 
-## Cómo ejecutar
+## CÃ³mo ejecutar
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/Daniel-567298/Front-End.git
+   git clone https://github.com/Daniel-567298/turismo-alto-biobio.git
    ```
 2. Abre index.html en tu navegador web.
